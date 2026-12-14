@@ -1,10 +1,40 @@
 [
   {
+    "title": "SECOP Ledger",
+    "subtitleEs": "Pipeline diario de datos de contratos públicos de Colombia",
+    "subtitleEn": "Daily data pipeline for Colombian public contracts",
+    "descriptionEs": "La fuente pública (SECOP II, API de Socrata) solo muestra la versión de hoy de cada contrato y no guarda historial. Construí un pipeline batch que corre cada día en la nube y guarda el historial completo de cambios: capas raw → silver → changes → gold con DuckDB y Parquet, historial SCD Tipo 2 y modelo estrella en dbt. Las cargas son idempotentes (staging → conciliar → publicar): un día solo se publica si sus filas coinciden con el conteo de la fuente.",
+    "descriptionEn": "The public source (SECOP II, Socrata API) shows only today's version of each contract and keeps no history. I built a batch pipeline that runs every day in the cloud and keeps the full change history: raw → silver → changes → gold layers with DuckDB and Parquet, SCD Type 2 history and a star schema in dbt. Loads are idempotent (staging → reconcile → publish): a day is published only when its rows match the source count.",
+    "stats": [
+      { "value": "2M", "labelEs": "contratos procesados cada día", "labelEn": "contracts processed every day" },
+      { "value": "83.8%", "labelEs": "de 739.014 cambios sin nueva fecha de cambio en la fuente", "labelEn": "of 739,014 changes had no new change date in the source" },
+      { "value": "$0", "labelEs": "en la nube: GitHub Actions + Backblaze B2 (API S3)", "labelEn": "in the cloud: GitHub Actions + Backblaze B2 (S3 API)" },
+      { "value": "117 + 59", "labelEs": "tests de pytest + tests de dbt, CI de punta a punta", "labelEn": "pytest tests + dbt tests, end-to-end CI" }
+    ],
+    "tags": ["PYTHON", "SQL", "DBT", "DUCKDB", "PARQUET", "AIRFLOW", "GITHUB_ACTIONS", "S3"],
+    "github": "https://github.com/JaimeGranados/secop-ledger",
+    "readmeEs": "https://github.com/JaimeGranados/secop-ledger/blob/HEAD/README.es.md",
+    "readmeEn": "https://github.com/JaimeGranados/secop-ledger#readme",
+    "image": "/projects/secop-ledger.svg",
+    "imageAltEs": "Diagrama del pipeline: API de Socrata → raw → silver → changes → gold (dbt)",
+    "imageAltEn": "Pipeline diagram: Socrata API → raw → silver → changes → gold (dbt)"
+  },
+  {
     "title": "Can Brazil Host the World Cup Again?",
-    "description": "Benchmarked Brazil's post-2014 World Cup economy against 4 other host nations using PostgreSQL, 7 analytical SQL views, and an interactive 6-page Power BI dashboard. Uncovered and fixed a hidden data misalignment bug affecting 775 rows of World Bank data.",
-    "tags": ["POSTGRESQL", "POWERBI"],
-    "link": "",
+    "subtitleEs": "Modelo de datos en PostgreSQL y análisis económico",
+    "subtitleEn": "PostgreSQL data model and economic analysis",
+    "descriptionEs": "Modelé datos del Banco Mundial en PostgreSQL para comparar la economía de Brasil después del Mundial 2014 con la de otros 4 países anfitriones. Escribí 7 vistas SQL analíticas como capa de consulta, y encontré y corregí un desalineamiento de datos que afectaba 775 filas y habría distorsionado todo el análisis. El resultado se entrega en un dashboard de Power BI de 6 páginas.",
+    "descriptionEn": "I modeled World Bank data in PostgreSQL to compare Brazil's economy after the 2014 World Cup with 4 other host countries. I wrote 7 analytical SQL views as the query layer, and found and fixed a data misalignment affecting 775 rows that would have skewed the whole analysis. The result is delivered in a 6-page Power BI dashboard.",
+    "stats": [
+      { "value": "775", "labelEs": "filas con un error de datos encontrado y corregido", "labelEn": "rows with a data error found and fixed" },
+      { "value": "7", "labelEs": "vistas SQL analíticas en PostgreSQL", "labelEn": "analytical SQL views in PostgreSQL" }
+    ],
+    "tags": ["SQL", "POSTGRESQL", "POWERBI"],
     "github": "https://github.com/JaimeGranados/brazil-world-cup-economic-analysis",
-    "image": "/projects/Home.png"
+    "readmeEs": "",
+    "readmeEn": "",
+    "image": "/projects/Home.png",
+    "imageAltEs": "Dashboard de Power BI del análisis del Mundial de Brasil",
+    "imageAltEn": "Power BI dashboard of the Brazil World Cup analysis"
   }
 ]

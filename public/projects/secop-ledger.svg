@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1020"/>
+      <stop offset="1" stop-color="#151b33"/>
+    </linearGradient>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#94a3b8"/>
+    </marker>
+  </defs>
+
+  <rect width="800" height="500" fill="url(#bg)"/>
+
+  <text x="40" y="58" fill="#f8fafc" font-size="30" font-weight="700">SECOP Ledger</text>
+  <text x="40" y="88" fill="#94a3b8" font-size="16">Daily batch · GitHub Actions + Backblaze B2 · $0</text>
+
+  <!-- Source -->
+  <rect x="40" y="130" width="720" height="56" rx="12" fill="#1e293b" stroke="#334155"/>
+  <text x="400" y="164" fill="#e2e8f0" font-size="17" font-weight="600" text-anchor="middle">datos.gov.co · Socrata API · ~2M contracts</text>
+  <line x1="400" y1="186" x2="400" y2="222" stroke="#94a3b8" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <!-- Layers -->
+  <g font-size="18" font-weight="700" text-anchor="middle">
+    <rect x="40" y="228" width="160" height="110" rx="12" fill="#3b2a14" stroke="#b45309"/>
+    <text x="120" y="268" fill="#fbbf24">raw</text>
+    <rect x="226" y="228" width="160" height="110" rx="12" fill="#1f2937" stroke="#9ca3af"/>
+    <text x="306" y="268" fill="#e5e7eb">silver</text>
+    <rect x="412" y="228" width="160" height="110" rx="12" fill="#1e1b4b" stroke="#6366f1"/>
+    <text x="492" y="268" fill="#a5b4fc">changes</text>
+    <rect x="598" y="228" width="162" height="110" rx="12" fill="#3f2a05" stroke="#eab308"/>
+    <text x="679" y="268" fill="#fde047">gold · dbt</text>
+  </g>
+  <g font-size="13" fill="#cbd5e1" text-anchor="middle">
+    <text x="120" y="294">full snapshot</text>
+    <text x="120" y="313">Parquet</text>
+    <text x="306" y="294">typed · deduped</text>
+    <text x="306" y="313">quarantine</text>
+    <text x="492" y="294">new / changed /</text>
+    <text x="492" y="313">disappeared</text>
+    <text x="679" y="294">SCD Type 2</text>
+    <text x="679" y="313">star schema</text>
+  </g>
+  <g stroke="#94a3b8" stroke-width="2" marker-end="url(#arrow)">
+    <line x1="200" y1="283" x2="222" y2="283"/>
+    <line x1="386" y1="283" x2="408" y2="283"/>
+    <line x1="572" y1="283" x2="594" y2="283"/>
+  </g>
+
+  <!-- Checks -->
+  <rect x="40" y="366" width="720" height="44" rx="10" fill="none" stroke="#22c55e" stroke-dasharray="6 5"/>
+  <text x="400" y="394" fill="#86efac" font-size="15" text-anchor="middle">reconciliation checks between every layer · staging → reconcile → publish</text>
+
+  <!-- Footer stats -->
+  <g font-size="14" fill="#94a3b8">
+    <text x="40" y="458">117 pytest · 59 dbt tests</text>
+    <text x="400" y="458" text-anchor="middle">DuckDB · Python · Airflow DAG</text>
+    <text x="760" y="458" text-anchor="end">idempotent loads</text>
+  </g>
+</svg>

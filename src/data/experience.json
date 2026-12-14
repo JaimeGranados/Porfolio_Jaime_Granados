@@ -3,10 +3,10 @@
     "dateEs": "Febrero 2026 - Actualidad",
     "dateEn": "February 2026 - Present",
     "titleEs": "Analista de Calidad de Datos para IA",
-    "titleEn": "AI Data Quality Analyst",
+    "titleEn": "Data Quality Analyst for AI",
     "company": "Meridial / Crowdgen",
-    "descriptionEs": "Evalué y corregí datos utilizados para entrenar modelos de inteligencia artificial, estudiando guías técnicas y aplicando estándares de calidad estrictos en cada proyecto. Dependiendo de la tarea, tuve que aprender distintos lenguajes de programación sobre la marcha - un proceso que despertó en mi interés real por los datos y sentó las bases para el trabajo analítico que hago hoy en PostgreSQL y Power BI.",
-    "descriptionEn": "I evaluated and corrected data used to train AI models, studying technical guidelines and applying strict quality standards on every project. Depending on the task, I had to pick up different programming languages on the fly - a process that sparked my real interest in data and laid the foundation for the analytical work I do today in PostgreSQL and Power BI.",
+    "descriptionEs": "Valido y corrijo datos usados para entrenar modelos de inteligencia artificial. Aplico reglas de calidad y guías técnicas escritas a cada registro: reviso que cumpla el estándar, encuentro errores e inconsistencias, los corrijo y justifico cada decisión. Según el proyecto, aprendo nuevas guías y lenguajes de programación rápido. Este trabajo es la base de cómo construyo pipelines hoy: los datos no se publican hasta que pasan sus controles.",
+    "descriptionEn": "I validate and correct data used to train artificial intelligence models. I apply quality rules and written technical guidelines to every record: I check that it meets the standard, find errors and inconsistencies, fix them and justify each decision. Depending on the project, I learn new guidelines and programming languages quickly. This work shapes how I build pipelines today: data is not published until it passes its checks.",
     "current": true
   }
 ]

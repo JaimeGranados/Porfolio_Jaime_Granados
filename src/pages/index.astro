@@ -3,18 +3,20 @@ import Layout from "@/layouts/Layout.astro"
 
 import AboutMe from "@/components/AboutMe.astro"
 import Briefcase from "@/components/icons/Briefcase.astro"
+import Code from "@/components/icons/Code.astro"
 import CodeDots from "@/components/icons/CodeDots.astro"
 import Experience from "@/components/Experience.astro"
 import UserHeart from "@/components/icons/UserHeart.astro"
 import Projects from "@/components/Projects.astro"
+import Skills from "@/components/Skills.astro"
 import SectionContainer from "@/components/SectionContainer.astro"
 import Hero from "@/components/Hero.astro"
 import TitleSection from "@/components/TitleSection.astro"
 ---
 
 <Layout
-  title="Jaime Granados - Analista de Datos | SQL, Power BI, PostgreSQL"
-  description="Portafolio de Jaime Granados, Analista de Datos especializado en SQL avanzado, Power BI y PostgreSQL. Estudiante de Ingeniería de Sistemas en Valledupar, Colombia."
+  title="Jaime Granados — Junior Data Engineer | Python, SQL, dbt, Airflow"
+  description="Jaime Granados, Junior Data Engineer en Valledupar, Colombia. Pipelines de datos probados e idempotentes con Python, SQL, dbt y Airflow. Tested, idempotent data pipelines: SECOP Ledger keeps the daily history of 2M public contracts."
 >
   <main class="px-4">
     <SectionContainer class="py-16 md:py-36">
@@ -36,6 +38,14 @@ import TitleSection from "@/components/TitleSection.astro"
         <span data-es="Experiencia" data-en="Experience">Experiencia</span>
       </TitleSection>
       <Experience />
+    </SectionContainer>
+
+    <SectionContainer id="habilidades">
+      <TitleSection>
+        <Code class="size-8" />
+        <span data-es="Habilidades" data-en="Skills">Habilidades</span>
+      </TitleSection>
+      <Skills />
     </SectionContainer>
 
     <SectionContainer id="sobre-mi">

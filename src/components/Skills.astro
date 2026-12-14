@@ -1,0 +1,26 @@
+---
+import skills from "@/data/skills.json"
+---
+
+<div class="grid gap-4 sm:grid-cols-2">
+  {
+    skills.map(({ groupEs, groupEn, items }) => (
+      <div class="p-5 rounded-xl border border-gray-300/60 bg-white/50 dark:border-white/10 dark:bg-white/5">
+        <h3 class="mb-3 text-lg font-semibold text-indigo-600 dark:text-indigo-300" data-es={groupEs} data-en={groupEn}>
+          {groupEs}
+        </h3>
+        <ul class="flex flex-wrap gap-2">
+          {items.map(({ es, en }) => (
+            <li
+              class="px-2.5 py-1 text-sm rounded-full bg-gray-200/70 text-gray-800 dark:bg-gray-800 dark:text-gray-200"
+              data-es={es}
+              data-en={en}
+            >
+              {es}
+            </li>
+          ))}
+        </ul>
+      </div>
+    ))
+  }
+</div>
