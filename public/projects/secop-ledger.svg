@@ -1,59 +1,60 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 810" width="1440" height="810" font-family="Segoe UI, ui-sans-serif, system-ui, -apple-system, sans-serif">
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#0b1020"/>
-      <stop offset="1" stop-color="#151b33"/>
+      <stop offset="0" stop-color="#0a1128"/>
+      <stop offset="1" stop-color="#14213d"/>
     </linearGradient>
-    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
-      <path d="M0 0 L10 5 L0 10 z" fill="#94a3b8"/>
-    </marker>
+    <radialGradient id="glow" cx="0.85" cy="0.1" r="0.7">
+      <stop offset="0" stop-color="#fcd116" stop-opacity="0.16"/>
+      <stop offset="1" stop-color="#fcd116" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M48 0H0V48" fill="none" stroke="#ffffff" stroke-opacity="0.035"/>
+    </pattern>
   </defs>
 
-  <rect width="800" height="500" fill="url(#bg)"/>
+  <rect width="1440" height="810" fill="url(#bg)"/>
+  <rect width="1440" height="810" fill="url(#grid)"/>
+  <rect width="1440" height="810" fill="url(#glow)"/>
 
-  <text x="40" y="58" fill="#f8fafc" font-size="30" font-weight="700">SECOP Ledger</text>
-  <text x="40" y="88" fill="#94a3b8" font-size="16">Daily batch · GitHub Actions + Backblaze B2 · $0</text>
+  <!-- Colombia flag accent -->
+  <rect x="96" y="96" width="72" height="8" fill="#fcd116"/>
+  <rect x="168" y="96" width="36" height="8" fill="#003893"/>
+  <rect x="204" y="96" width="36" height="8" fill="#ce1126"/>
 
-  <!-- Source -->
-  <rect x="40" y="130" width="720" height="56" rx="12" fill="#1e293b" stroke="#334155"/>
-  <text x="400" y="164" fill="#e2e8f0" font-size="17" font-weight="600" text-anchor="middle">datos.gov.co · Socrata API · ~2M contracts</text>
-  <line x1="400" y1="186" x2="400" y2="222" stroke="#94a3b8" stroke-width="2" marker-end="url(#arrow)"/>
+  <!-- Title -->
+  <text x="96" y="190" fill="#f8fafc" font-size="84" font-weight="800" letter-spacing="2">SECOP LEDGER</text>
+  <text x="96" y="242" fill="#94a3b8" font-size="30">The daily history of Colombia's public contracts</text>
 
-  <!-- Layers -->
-  <g font-size="18" font-weight="700" text-anchor="middle">
-    <rect x="40" y="228" width="160" height="110" rx="12" fill="#3b2a14" stroke="#b45309"/>
-    <text x="120" y="268" fill="#fbbf24">raw</text>
-    <rect x="226" y="228" width="160" height="110" rx="12" fill="#1f2937" stroke="#9ca3af"/>
-    <text x="306" y="268" fill="#e5e7eb">silver</text>
-    <rect x="412" y="228" width="160" height="110" rx="12" fill="#1e1b4b" stroke="#6366f1"/>
-    <text x="492" y="268" fill="#a5b4fc">changes</text>
-    <rect x="598" y="228" width="162" height="110" rx="12" fill="#3f2a05" stroke="#eab308"/>
-    <text x="679" y="268" fill="#fde047">gold · dbt</text>
-  </g>
-  <g font-size="13" fill="#cbd5e1" text-anchor="middle">
-    <text x="120" y="294">full snapshot</text>
-    <text x="120" y="313">Parquet</text>
-    <text x="306" y="294">typed · deduped</text>
-    <text x="306" y="313">quarantine</text>
-    <text x="492" y="294">new / changed /</text>
-    <text x="492" y="313">disappeared</text>
-    <text x="679" y="294">SCD Type 2</text>
-    <text x="679" y="313">star schema</text>
-  </g>
-  <g stroke="#94a3b8" stroke-width="2" marker-end="url(#arrow)">
-    <line x1="200" y1="283" x2="222" y2="283"/>
-    <line x1="386" y1="283" x2="408" y2="283"/>
-    <line x1="572" y1="283" x2="594" y2="283"/>
+  <!-- KPIs (analysis/RESULTS.md, 2026-12-14) -->
+  <g>
+    <text x="96" y="372" fill="#fcd116" font-size="64" font-weight="700">2,038,960</text>
+    <text x="96" y="410" fill="#cbd5e1" font-size="22">contracts tracked every day</text>
+
+    <text x="560" y="372" fill="#f8fafc" font-size="64" font-weight="700">25.7%</text>
+    <text x="560" y="410" fill="#cbd5e1" font-size="22">modified after signing (2025)</text>
+
+    <text x="920" y="372" fill="#f8fafc" font-size="64" font-weight="700">+53 days</text>
+    <text x="920" y="410" fill="#cbd5e1" font-size="22">median extension</text>
   </g>
 
-  <!-- Checks -->
-  <rect x="40" y="366" width="720" height="44" rx="10" fill="none" stroke="#22c55e" stroke-dasharray="6 5"/>
-  <text x="400" y="394" fill="#86efac" font-size="15" text-anchor="middle">reconciliation checks between every layer · staging → reconcile → publish</text>
-
-  <!-- Footer stats -->
-  <g font-size="14" fill="#94a3b8">
-    <text x="40" y="458">117 pytest · 59 dbt tests</text>
-    <text x="400" y="458" text-anchor="middle">DuckDB · Python · Airflow DAG</text>
-    <text x="760" y="458" text-anchor="end">idempotent loads</text>
+  <!-- Current status bar -->
+  <text x="96" y="512" fill="#e2e8f0" font-size="24" font-weight="600">Where contracts are now</text>
+  <g>
+    <rect x="96" y="534" width="582" height="44" fill="#3b82f6"/>
+    <rect x="678" y="534" width="327" height="44" fill="#fcd116"/>
+    <rect x="1005" y="534" width="310" height="44" fill="#22c55e"/>
+    <rect x="1315" y="534" width="29" height="44" fill="#64748b"/>
   </g>
+  <g font-size="20" fill="#cbd5e1">
+    <circle cx="106" cy="616" r="8" fill="#3b82f6"/><text x="124" y="623">In execution 46.6%</text>
+    <circle cx="410" cy="616" r="8" fill="#fcd116"/><text x="428" y="623">Modified 26.2%</text>
+    <circle cx="680" cy="616" r="8" fill="#22c55e"/><text x="698" y="623">Finished or closed 24.8%</text>
+    <circle cx="1020" cy="616" r="8" fill="#64748b"/><text x="1038" y="623">Other</text>
+  </g>
+
+  <!-- Footer -->
+  <line x1="96" y1="690" x2="1344" y2="690" stroke="#ffffff" stroke-opacity="0.12"/>
+  <text x="96" y="732" fill="#94a3b8" font-size="20">Source: SECOP II · datos.gov.co (Socrata API)</text>
+  <text x="1344" y="732" fill="#94a3b8" font-size="20" text-anchor="end">Python · DuckDB · dbt · GitHub Actions</text>
 </svg>
