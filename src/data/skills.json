@@ -1,0 +1,176 @@
+[
+  {
+    "groupEs": "Lenguajes",
+    "groupEn": "Languages",
+    "items": [
+      {
+        "es": "Python",
+        "en": "Python"
+      },
+      {
+        "es": "SQL",
+        "en": "SQL"
+      },
+      {
+        "es": "Bash",
+        "en": "Bash"
+      },
+      {
+        "es": "PowerShell",
+        "en": "PowerShell"
+      }
+    ]
+  },
+  {
+    "groupEs": "Datos",
+    "groupEn": "Data",
+    "items": [
+      {
+        "es": "dbt",
+        "en": "dbt"
+      },
+      {
+        "es": "DuckDB",
+        "en": "DuckDB"
+      },
+      {
+        "es": "PostgreSQL",
+        "en": "PostgreSQL"
+      },
+      {
+        "es": "Parquet",
+        "en": "Parquet"
+      },
+      {
+        "es": "pandas",
+        "en": "pandas"
+      },
+      {
+        "es": "NumPy",
+        "en": "NumPy"
+      },
+      {
+        "es": "Power BI",
+        "en": "Power BI"
+      }
+    ]
+  },
+  {
+    "groupEs": "Orquestación, nube y DevOps",
+    "groupEn": "Orchestration, cloud and DevOps",
+    "items": [
+      {
+        "es": "Airflow",
+        "en": "Airflow"
+      },
+      {
+        "es": "GitHub Actions",
+        "en": "GitHub Actions"
+      },
+      {
+        "es": "API S3 (Backblaze B2, boto3)",
+        "en": "S3 API (Backblaze B2, boto3)"
+      },
+      {
+        "es": "Docker Compose",
+        "en": "Docker Compose"
+      },
+      {
+        "es": "Git / GitHub (flujo de PRs)",
+        "en": "Git / GitHub (PR flow)"
+      },
+      {
+        "es": "uv",
+        "en": "uv"
+      },
+      {
+        "es": "ruff",
+        "en": "ruff"
+      }
+    ]
+  },
+  {
+    "groupEs": "Calidad de datos y testing",
+    "groupEn": "Data quality and testing",
+    "items": [
+      {
+        "es": "pytest",
+        "en": "pytest"
+      },
+      {
+        "es": "Tests de dbt",
+        "en": "dbt tests"
+      },
+      {
+        "es": "Contratos de datos (YAML)",
+        "en": "Data contracts (YAML)"
+      },
+      {
+        "es": "Controles de conciliación",
+        "en": "Reconciliation checks"
+      },
+      {
+        "es": "Alertas y heartbeat",
+        "en": "Alerts and heartbeat"
+      }
+    ]
+  },
+  {
+    "groupEs": "Conceptos",
+    "groupEn": "Concepts",
+    "items": [
+      {
+        "es": "Idempotencia",
+        "en": "Idempotency"
+      },
+      {
+        "es": "SCD Tipo 2",
+        "en": "SCD Type 2"
+      },
+      {
+        "es": "Modelo estrella",
+        "en": "Star schema"
+      },
+      {
+        "es": "Arquitectura medallón",
+        "en": "Medallion architecture"
+      },
+      {
+        "es": "Observabilidad",
+        "en": "Observability"
+      }
+    ]
+  },
+  {
+    "groupEs": "Aprendiendo ahora",
+    "groupEn": "Learning now",
+    "items": [
+      {
+        "es": "Databricks",
+        "en": "Databricks"
+      },
+      {
+        "es": "PySpark",
+        "en": "PySpark"
+      },
+      {
+        "es": "Delta Lake",
+        "en": "Delta Lake"
+      }
+    ]
+  },
+  {
+    "groupEs": "Idiomas",
+    "groupEn": "Spoken languages",
+    "items": [
+      {
+        "es": "Español (nativo)",
+        "en": "Spanish (native)"
+      },
+      {
+        "es": "Inglés B2 (estudiando para C1)",
+        "en": "English B2 (studying for C1)"
+      }
+    ]
+  }
+]

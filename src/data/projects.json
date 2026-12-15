@@ -1,10 +1,41 @@
 [
   {
+    "title": "SECOP Ledger",
+    "subtitleEs": "Pipeline diario de datos de contratos públicos de Colombia",
+    "subtitleEn": "Daily data pipeline for Colombian public contracts",
+    "descriptionEs": "La fuente pública de contratos (SECOP II) solo muestra la versión de hoy y no guarda historial. Construí un pipeline batch que corre cada día en la nube y guarda el historial completo de cambios, con cargas idempotentes y controles de conciliación contra la fuente.",
+    "descriptionEn": "The public contracts source (SECOP II) shows only today's version and keeps no history. I built a batch pipeline that runs every day in the cloud and keeps the full change history, with idempotent loads and reconciliation checks against the source.",
+    "stats": [
+      { "value": "2M", "labelEs": "contratos al día", "labelEn": "contracts a day" },
+      { "value": "83.8%", "labelEs": "de los cambios sin fecha en la fuente", "labelEn": "of changes not dated by the source" },
+      { "value": "$0", "labelEs": "costo en la nube", "labelEn": "cloud cost" },
+      { "value": "117 + 59", "labelEs": "tests de pytest + dbt", "labelEn": "pytest + dbt tests" }
+    ],
+    "tags": ["Python", "SQL", "dbt", "DuckDB", "Airflow", "GitHub Actions"],
+    "github": "https://github.com/JaimeGranados/secop-ledger",
+    "readmeEs": "https://github.com/JaimeGranados/secop-ledger/blob/HEAD/README.es.md",
+    "readmeEn": "https://github.com/JaimeGranados/secop-ledger#readme",
+    "image": "/projects/secop-ledger.svg",
+    "imageAltEs": "Portada de SECOP Ledger: 2.038.960 contratos, 25,7% modificados después de firmados",
+    "imageAltEn": "SECOP Ledger cover: 2,038,960 contracts, 25.7% modified after signing"
+  },
+  {
     "title": "Can Brazil Host the World Cup Again?",
-    "description": "Benchmarked Brazil's post-2014 World Cup economy against 4 other host nations using PostgreSQL, 7 analytical SQL views, and an interactive 6-page Power BI dashboard. Uncovered and fixed a hidden data misalignment bug affecting 775 rows of World Bank data.",
-    "tags": ["POSTGRESQL", "POWERBI"],
-    "link": "",
+    "subtitleEs": "Modelo de datos en PostgreSQL y análisis económico",
+    "subtitleEn": "PostgreSQL data model and economic analysis",
+    "descriptionEs": "Modelé datos del Banco Mundial en PostgreSQL para comparar la economía de Brasil después del Mundial 2014 con otros 4 países anfitriones. Encontré y corregí un desalineamiento de datos que habría distorsionado todo el análisis. Los resultados se entregan en Power BI.",
+    "descriptionEn": "I modeled World Bank data in PostgreSQL to compare Brazil's economy after the 2014 World Cup with 4 other host countries. I found and fixed a data misalignment that would have skewed the whole analysis. The results are delivered in Power BI.",
+    "stats": [
+      { "value": "775", "labelEs": "filas del Banco Mundial, 2002–2024", "labelEn": "World Bank rows, 2002–2024" },
+      { "value": "7", "labelEs": "vistas SQL analíticas", "labelEn": "analytical SQL views" },
+      { "value": "5", "labelEs": "países comparados", "labelEn": "countries compared" }
+    ],
+    "tags": ["SQL", "PostgreSQL", "Power BI"],
     "github": "https://github.com/JaimeGranados/brazil-world-cup-economic-analysis",
-    "image": "/projects/Home.png"
+    "readmeEs": "",
+    "readmeEn": "",
+    "image": "/projects/Home.png",
+    "imageAltEs": "Dashboard de Power BI del análisis del Mundial de Brasil",
+    "imageAltEn": "Power BI dashboard of the Brazil World Cup analysis"
   }
 ]

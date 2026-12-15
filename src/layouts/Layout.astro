@@ -27,14 +27,11 @@ const jsonLd = {
   name: "Jaime Granados",
   url: siteUrl,
   sameAs: [
-    "https://www.linkedin.com/in/jaimegranados",
+    "https://www.linkedin.com/in/jaime-granados-903734397",
     "https://github.com/JaimeGranados",
   ],
-  jobTitle: "Ingeniero en Sistemas y Analista de Datos",
-  worksFor: {
-    "@type": "Organization",
-    name: "Freelance",
-  },
+  jobTitle: "Junior Data Engineer",
+  knowsAbout: ["Data Engineering", "Python", "SQL", "dbt", "Airflow", "DuckDB", "Data Quality"],
 };
 ---
 
@@ -63,8 +60,6 @@ const jsonLd = {
 
     <!-- Twitter / X -->
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:site" content="@jaimegranados" />
-    <meta name="twitter:creator" content="@jaimegranados" />
     <meta name="twitter:title" content={title} />
     <meta name="twitter:description" content={description} />
     <meta name="twitter:image" content={ogImage} />
@@ -103,6 +98,14 @@ const jsonLd = {
           document.querySelectorAll("[data-es][data-en]").forEach((el) => {
             const text = lang === "en" ? el.getAttribute("data-en") : el.getAttribute("data-es")
             if (text !== null) el.textContent = text
+          })
+          document.querySelectorAll("[data-alt-es][data-alt-en]").forEach((el) => {
+            const alt = lang === "en" ? el.getAttribute("data-alt-en") : el.getAttribute("data-alt-es")
+            if (alt !== null) el.setAttribute("alt", alt)
+          })
+          document.querySelectorAll("[data-aria-es][data-aria-en]").forEach((el) => {
+            const label = lang === "en" ? el.getAttribute("data-aria-en") : el.getAttribute("data-aria-es")
+            if (label !== null) el.setAttribute("aria-label", label)
           })
           document.querySelectorAll("[data-lang]").forEach((el) => {
             const htmlEl = el as HTMLElement

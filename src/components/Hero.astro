@@ -1,11 +1,18 @@
 ---
 const personalImageAlt = "Jaime Granados"
 import Badge from "@/components/Badge.astro"
+import FileIcon from "@/components/icons/File.astro"
 import GitHubIcon from "@/components/icons/GitHub.astro"
 import LinkedInIcon from "@/components/icons/LinkedIn.astro"
 import MailIcon from "@/components/icons/Mail.astro"
 import SparklesIcon from "@/components/icons/Sparkles.astro"
 import SocialPill from "@/components/SocialPill.astro"
+import cv from "@/data/cv.json"
+
+// The CV links appear only when cv.json has "ready": true.
+// Put both PDFs in public/cv/ before you turn it on.
+const CV = { es: cv.es, en: cv.en }
+const hasCv = cv.ready
 ---
 
 <div class="max-w-xl">
@@ -36,24 +43,26 @@ import SocialPill from "@/components/SocialPill.astro"
   <h1
     class="anim-fade-in anim-delay-1 text-4xl font-bold tracking-tight text-gray-800 sm:text-5xl dark:text-white"
   >
-    <span data-es="Hola, soy" data-en="Hi, I'm">Hola, soy</span> <span class="gradient-name">Jaime Grandos</span> 
+    <span data-es="Hola, soy" data-en="Hi, I'm">Hola, soy</span> <span class="gradient-name">Jaime Granados</span>
   </h1>
 
   <p
     class="anim-fade-in anim-delay-2 mt-6 text-xl text-gray-800 dark:[&>strong]:text-yellow-200 [&>strong]:text-yellow-500 [&>strong]:font-semibold dark:text-gray-300"
   >
-   <span
-      data-es="Estudiante de Ingeniería de Sistemas con experiencia real en datos. Analista de Datos con dominio de SQL avanzado, Power BI, PostgreSQL, Python, pandas y NumPy, con base en Valledupar, Colombia. Transformo datos complejos en decisiones claras y seguras."
-      data-en="Systems Engineering student with real hands-on data experience. Data Analyst skilled in advanced SQL, Power BI, PostgreSQL, Python, pandas and NumPy, based in Valledupar, Colombia. I turn complex data into clear, reliable decisions."
-  >
+    <span
+      data-es="Junior Data Engineer en Valledupar, Colombia. Construyo pipelines de datos probados e idempotentes con Python, SQL, dbt y Airflow, que corren solos en la nube y prueban cada número contra la fuente."
+      data-en="Junior Data Engineer based in Valledupar, Colombia. I build tested, idempotent data pipelines with Python, SQL, dbt and Airflow that run on their own in the cloud and prove every number against the source."
+    >Junior Data Engineer en Valledupar, Colombia. Construyo pipelines de datos probados e idempotentes con Python, SQL, dbt y Airflow, que corren solos en la nube y prueban cada número contra la fuente.</span>
   </p>
   <nav
     class="anim-fade-in anim-delay-3 flex flex-wrap gap-4 mt-8"
     aria-label="Redes sociales y contacto"
+    data-aria-es="Redes sociales y contacto"
+    data-aria-en="Social links and contact"
   >
     <SocialPill href="https://mail.google.com/mail/?view=cm&fs=1&to=jaimealfonsogranados3@gmail.com" target="_blank">
       <MailIcon class="size-4" />
-      Contáctame
+      <span data-es="Contáctame" data-en="Contact me">Contáctame</span>
     </SocialPill>
     <SocialPill href="https://www.linkedin.com/in/jaime-granados-903734397">
       <LinkedInIcon class="size-4" />
@@ -63,5 +72,23 @@ import SocialPill from "@/components/SocialPill.astro"
       <GitHubIcon class="size-4" />
       GitHub
     </SocialPill>
+    {
+      hasCv && (
+        <>
+          <span data-lang="es">
+            <SocialPill href={CV.es}>
+              <FileIcon class="size-4" />
+              CV (PDF)
+            </SocialPill>
+          </span>
+          <span data-lang="en" style="display: none;">
+            <SocialPill href={CV.en}>
+              <FileIcon class="size-4" />
+              Resume (PDF)
+            </SocialPill>
+          </span>
+        </>
+      )
+    }
   </nav>
 </div>
